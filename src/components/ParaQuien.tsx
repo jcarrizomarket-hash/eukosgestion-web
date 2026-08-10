@@ -7,16 +7,17 @@ export default function ParaQuien() {
             Para quién es
           </span>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Arrancamos con hostelería y catering.
+            Sistema de gestión de horarios
           </h2>
           <p className="mt-4 leading-relaxed text-ink/70">
-            Hoy Eukos Gestión coordina camareros y personal de sala para eventos y catering —
-            ahí nació, resolviendo un problema real de coordinación diaria.
+            Hoy Eukos Gestión ayuda a la coordinación de toda empresa con empleados por
+            tiempo parcial, por horas, servicios de reparación, servicios de asistencias,
+            vigilancia. Resolviendo problemas reales de coordinación diaria.
           </p>
         </div>
         <div>
           <h3 className="text-xl font-bold tracking-tight text-ink">
-            Pero el motor no es solo para camareros.
+            Soluciones para cada empresa y sector
           </h3>
           <p className="mt-4 leading-relaxed text-ink/70">
             Cualquier empresa que envía personal constante a hacer servicios fuera de la oficina
