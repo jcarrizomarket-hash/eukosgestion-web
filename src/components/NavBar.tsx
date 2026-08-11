@@ -22,7 +22,7 @@ export default function NavBar() {
           ))}
         </nav>
         <a
-          href="mailto:jcarrizo@jcarrizo.com"
+          href="#contacto"
           className="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition-colors hover:bg-teal"
         >
           Pedir demo

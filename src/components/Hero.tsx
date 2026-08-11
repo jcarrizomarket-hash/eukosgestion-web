@@ -18,7 +18,7 @@ export default function Hero() {
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
           <a
-            href="mailto:jcarrizo@jcarrizo.com"
+            href="#contacto"
             className="rounded-full bg-ink px-7 py-3.5 text-sm font-semibold text-paper transition-colors hover:bg-teal"
           >
             Pedir una demo
