@@ -6,10 +6,10 @@ const modulos = [
     texto: "Pedidos, asignación de personal, confirmación por WhatsApp y control de asistencia por QR.",
   },
   {
-    estado: "Próximamente",
-    activo: false,
+    estado: "En vivo",
+    activo: true,
     titulo: "Gestión de Entrevistas",
-    texto: "Reclutamiento y selección de personal, integrado con el mismo panel operativo.",
+    texto: "Reclutamiento y selección de personal: candidatos, documentación y entrevistas, integrado con el mismo panel operativo.",
   },
   {
     estado: "En el roadmap",

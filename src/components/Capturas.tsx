@@ -2,6 +2,10 @@ import dashboard from "../assets/screenshots/dashboard.jpg";
 import registrosQr from "../assets/screenshots/registros-qr.jpg";
 import controlQr from "../assets/screenshots/control-qr.jpg";
 import envios from "../assets/screenshots/envios.jpg";
+import entrevistasDashboard from "../assets/screenshots/entrevistas-dashboard.jpg";
+import entrevistasCandidatos from "../assets/screenshots/entrevistas-candidatos.jpg";
+import entrevistasDocumentos from "../assets/screenshots/entrevistas-documentos.jpg";
+import entrevistasLista from "../assets/screenshots/entrevistas-lista.jpg";
 
 function Frame({
   src,
@@ -45,6 +49,23 @@ export default function Capturas() {
         <Frame src={registrosQr} alt="Registros de entrada y salida por QR" caption="Registros de entrada y salida, con horas calculadas automáticamente" />
         <Frame src={controlQr} alt="Código QR de control de entrada y salida" caption="Cada evento genera su propio QR de control" />
         <Frame src={envios} alt="Panel de envíos y comunicación" caption="Ofertas de turno y confirmaciones, todo desde un mismo panel" />
+      </div>
+
+      <div className="mt-20 mb-8 flex items-center gap-3">
+        <span className="text-xs font-semibold uppercase tracking-widest text-teal">
+          Gestión de Entrevistas
+        </span>
+        <span className="rounded-full bg-teal/10 px-2.5 py-0.5 text-[11px] font-semibold text-teal">
+          En vivo
+        </span>
+      </div>
+
+      <Frame src={entrevistasDashboard} alt="Dashboard de Gestión de Entrevistas" caption="Candidatos, documentación y entrevistas programadas, de un vistazo" />
+
+      <div className="mt-8 grid gap-8 sm:grid-cols-2">
+        <Frame src={entrevistasCandidatos} alt="Listado de candidatos" caption="Candidatos con documentación completa o pendiente, separados automáticamente" />
+        <Frame src={entrevistasDocumentos} alt="Gestión de documentos por candidato" caption="CV, DNI y datos bancarios, con seguimiento de qué falta subir" />
+        <Frame src={entrevistasLista} alt="Lista de entrevistas del día" caption="Entrevistas del día con estado de documentación y acción rápida" />
       </div>
     </section>
   );
