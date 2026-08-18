@@ -51,11 +51,11 @@ export default function CTA() {
     <section id="contacto" className="mx-auto max-w-xl px-6 py-24">
       <div className="text-center">
         <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-          ¿Coordinás personal que sale a trabajar a la calle?
+          ¿Coordinás camareros para catering o eventos?
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-ink/70">
-          Contanos cómo trabajás hoy y te mostramos cómo Eukos Gestión reemplaza el WhatsApp
-          suelto y las planillas por un circuito ordenado, de punta a punta.
+          Contanos cómo convocás hoy a tu equipo y te mostramos cómo Eukos Gestión lo
+          reemplaza por un circuito de WhatsApp y control por QR, de punta a punta.
         </p>
       </div>
 
