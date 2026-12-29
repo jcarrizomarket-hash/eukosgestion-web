@@ -31,6 +31,14 @@ function Frame({
   );
 }
 
+const videos = [
+  { src: "/videos/demo-final-femenino.mp4", caption: "Demo del producto" },
+  { src: "/videos/linkedin-del-aviso-al-fichaje.mp4", caption: "Del aviso al fichaje" },
+  { src: "/videos/linkedin-del-pedido-al-fichaje.mp4", caption: "Del pedido al fichaje" },
+  { src: "/videos/linkedin-horas-que-facturas.mp4", caption: "Las horas que facturas" },
+  { src: "/videos/linkedin-parte-se-escribe-solo.mp4", caption: "El parte se escribe solo" },
+];
+
 export default function Capturas() {
   return (
     <section className="mx-auto max-w-5xl px-6 py-24">
@@ -66,6 +74,23 @@ export default function Capturas() {
         <Frame src={entrevistasCandidatos} alt="Listado de candidatos" caption="Candidatos con documentación completa o pendiente, separados automáticamente" />
         <Frame src={entrevistasDocumentos} alt="Gestión de documentos por candidato" caption="CV, DNI y datos bancarios, con seguimiento de qué falta subir" />
         <Frame src={entrevistasLista} alt="Lista de entrevistas del día" caption="Entrevistas del día con estado de documentación y acción rápida" />
+      </div>
+
+      <div className="mt-20 mb-8 flex items-center gap-3">
+        <span className="text-xs font-semibold uppercase tracking-widest text-teal">
+          En vídeo
+        </span>
+      </div>
+
+      <div className="grid gap-8 sm:grid-cols-2">
+        {videos.map((v) => (
+          <div key={v.src} className="overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-lg">
+            <video src={v.src} controls preload="metadata" playsInline className="w-full bg-black" />
+            <p className="border-t border-ink/10 px-4 py-3 text-sm font-medium text-ink/70">
+              {v.caption}
+            </p>
+          </div>
+        ))}
       </div>
     </section>
   );
