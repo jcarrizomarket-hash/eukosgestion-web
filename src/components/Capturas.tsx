@@ -39,6 +39,8 @@ const videos = [
   { src: "/videos/linkedin-parte-se-escribe-solo.mp4", caption: "El parte se escribe solo" },
 ];
 
+const [featured, ...rest] = videos;
+
 export default function Capturas() {
   return (
     <section className="mx-auto max-w-5xl px-6 py-24">
@@ -82,8 +84,15 @@ export default function Capturas() {
         </span>
       </div>
 
-      <div className="grid gap-8 sm:grid-cols-2">
-        {videos.map((v) => (
+      <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-lg">
+        <video src={featured.src} controls preload="metadata" playsInline className="w-full bg-black" />
+        <p className="border-t border-ink/10 px-4 py-3 text-sm font-medium text-ink/70">
+          {featured.caption}
+        </p>
+      </div>
+
+      <div className="mt-8 grid gap-8 sm:grid-cols-2">
+        {rest.map((v) => (
           <div key={v.src} className="overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-lg">
             <video src={v.src} controls preload="metadata" playsInline className="w-full bg-black" />
             <p className="border-t border-ink/10 px-4 py-3 text-sm font-medium text-ink/70">
